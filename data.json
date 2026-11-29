@@ -1,75 +1,75 @@
 {
- "generated_at": "2026-11-29 11:00:02",
+ "generated_at": "2026-11-29 11:30:02",
  "realtime": [
   {
    "nm": "魔法秘境",
-   "realtime_wan": 242.241875,
-   "ratio": 25.04,
+   "realtime_wan": 265.226698,
+   "ratio": 25.36,
    "days": 3,
-   "cum_wan": 1810.5666019999999
+   "cum_wan": 1833.551425
   },
   {
    "nm": "泥面人",
-   "realtime_wan": 148.08332,
-   "ratio": 15.31,
+   "realtime_wan": 160.84731000000002,
+   "ratio": 15.38,
    "days": 3,
-   "cum_wan": 1593.228256
+   "cum_wan": 1605.992246
   },
   {
    "nm": "饥饿游戏：收获日出",
-   "realtime_wan": 106.61786799999999,
-   "ratio": 11.02,
+   "realtime_wan": 114.403899,
+   "ratio": 10.94,
    "days": 10,
-   "cum_wan": 6440.741404
+   "cum_wan": 6448.527435
   },
   {
    "nm": "神探之痕迹",
-   "realtime_wan": 67.76124200000001,
-   "ratio": 7.0,
+   "realtime_wan": 74.84654,
+   "ratio": 7.16,
    "days": 60,
-   "cum_wan": 77931.220531
+   "cum_wan": 77938.30582899999
   },
   {
    "nm": "生化危机：爆发夜",
-   "realtime_wan": 45.710117,
-   "ratio": 4.72,
+   "realtime_wan": 50.141428999999995,
+   "ratio": 4.79,
    "days": 56,
-   "cum_wan": 56802.094410000005
-  },
-  {
-   "nm": "沙丘",
-   "realtime_wan": 41.244443,
-   "ratio": 4.26,
-   "days": 1865,
-   "cum_wan": 26543.303712
+   "cum_wan": 56806.525722000006
   },
   {
    "nm": "珠穆朗玛：云中彼岸",
-   "realtime_wan": 41.001739,
-   "ratio": 4.24,
+   "realtime_wan": 44.466766,
+   "ratio": 4.25,
    "days": 24,
-   "cum_wan": 2895.629769
+   "cum_wan": 2899.0947960000003
   },
   {
    "nm": "悲伤逆流成河",
-   "realtime_wan": 40.894144,
-   "ratio": 4.23,
+   "realtime_wan": 43.248543,
+   "ratio": 4.13,
    "days": 2992,
-   "cum_wan": 36230.312831
+   "cum_wan": 36232.66723
+  },
+  {
+   "nm": "沙丘",
+   "realtime_wan": 42.481501,
+   "ratio": 4.06,
+   "days": 1865,
+   "cum_wan": 26544.54077
   },
   {
    "nm": "八仙！",
-   "realtime_wan": 29.757617,
-   "ratio": 3.08,
+   "realtime_wan": 32.715813,
+   "ratio": 3.13,
    "days": 135,
-   "cum_wan": 207816.584711
+   "cum_wan": 207819.542907
   },
   {
    "nm": "什么意思夫妇",
-   "realtime_wan": 27.643946999999997,
-   "ratio": 2.86,
+   "realtime_wan": 30.573104999999998,
+   "ratio": 2.92,
    "days": 60,
-   "cum_wan": 44700.242995
+   "cum_wan": 44703.172153
   }
  ],
  "presale": [
