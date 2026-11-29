@@ -1,75 +1,75 @@
 {
- "generated_at": "2026-11-29 18:00:02",
+ "generated_at": "2026-11-29 18:30:02",
  "realtime": [
   {
    "nm": "魔法秘境",
-   "realtime_wan": 718.609149,
-   "ratio": 23.63,
+   "realtime_wan": 741.452123,
+   "ratio": 23.39,
    "days": 3,
-   "cum_wan": 2287.152209
+   "cum_wan": 2309.995183
   },
   {
    "nm": "泥面人",
-   "realtime_wan": 552.652396,
-   "ratio": 18.17,
+   "realtime_wan": 583.970404,
+   "ratio": 18.42,
    "days": 3,
-   "cum_wan": 1998.8060030000001
+   "cum_wan": 2030.1240109999999
   },
   {
    "nm": "饥饿游戏：收获日出",
-   "realtime_wan": 364.34391600000004,
-   "ratio": 11.98,
+   "realtime_wan": 381.874908,
+   "ratio": 12.05,
    "days": 10,
-   "cum_wan": 6699.09635
+   "cum_wan": 6716.627342
   },
   {
    "nm": "神探之痕迹",
-   "realtime_wan": 296.74552400000005,
-   "ratio": 9.76,
+   "realtime_wan": 310.83947,
+   "ratio": 9.81,
    "days": 60,
-   "cum_wan": 78160.725029
+   "cum_wan": 78174.818975
   },
   {
    "nm": "生化危机：爆发夜",
-   "realtime_wan": 200.51070900000002,
-   "ratio": 6.59,
+   "realtime_wan": 209.21364,
+   "ratio": 6.6,
    "days": 56,
-   "cum_wan": 56957.373623
+   "cum_wan": 56966.076554
   },
   {
    "nm": "什么意思夫妇",
-   "realtime_wan": 112.77588700000001,
-   "ratio": 3.71,
+   "realtime_wan": 118.13030400000001,
+   "ratio": 3.73,
    "days": 60,
-   "cum_wan": 44785.473577
+   "cum_wan": 44790.827994
   },
   {
    "nm": "珠穆朗玛：云中彼岸",
-   "realtime_wan": 98.396985,
-   "ratio": 3.24,
+   "realtime_wan": 101.653748,
+   "ratio": 3.21,
    "days": 24,
-   "cum_wan": 2953.129786
+   "cum_wan": 2956.386549
   },
   {
    "nm": "悲伤逆流成河",
-   "realtime_wan": 95.658342,
-   "ratio": 3.15,
+   "realtime_wan": 99.609064,
+   "ratio": 3.14,
    "days": 2992,
-   "cum_wan": 36285.324038
+   "cum_wan": 36289.27476
   },
   {
    "nm": "八仙！",
-   "realtime_wan": 88.005865,
-   "ratio": 2.89,
+   "realtime_wan": 89.87297099999999,
+   "ratio": 2.84,
    "days": 135,
-   "cum_wan": 207874.924013
+   "cum_wan": 207876.791119
   },
   {
    "nm": "指尖谋杀",
-   "realtime_wan": 81.082566,
-   "ratio": 2.67,
+   "realtime_wan": 85.230471,
+   "ratio": 2.69,
    "days": 2,
-   "cum_wan": 322.43743900000004
+   "cum_wan": 326.585344
   }
  ],
  "presale": [
