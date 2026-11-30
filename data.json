@@ -1,75 +1,75 @@
 {
- "generated_at": "2026-11-30 08:00:02",
+ "generated_at": "2026-11-30 09:00:03",
  "realtime": [
   {
    "nm": "泥面人",
-   "realtime_wan": 30.810948,
-   "ratio": 18.86,
+   "realtime_wan": 31.813,
+   "ratio": 18.88,
    "days": 4,
-   "cum_wan": 2238.56094
+   "cum_wan": 2239.562992
   },
   {
    "nm": "魔法秘境",
-   "realtime_wan": 19.845135,
-   "ratio": 12.15,
+   "realtime_wan": 19.965099,
+   "ratio": 11.85,
    "days": 4,
-   "cum_wan": 2396.504242
+   "cum_wan": 2396.624206
   },
   {
    "nm": "神探之痕迹",
-   "realtime_wan": 15.517551000000001,
-   "ratio": 9.5,
+   "realtime_wan": 16.258807,
+   "ratio": 9.65,
    "days": 61,
-   "cum_wan": 78266.464973
+   "cum_wan": 78267.206229
   },
   {
    "nm": "饥饿游戏：收获日出",
-   "realtime_wan": 15.153544,
-   "ratio": 9.27,
+   "realtime_wan": 15.945251999999998,
+   "ratio": 9.46,
    "days": 11,
-   "cum_wan": 6821.655867
+   "cum_wan": 6822.447575
   },
   {
    "nm": "生化危机：爆发夜",
-   "realtime_wan": 8.180321000000001,
-   "ratio": 5.01,
+   "realtime_wan": 8.427078999999999,
+   "ratio": 5.0,
    "days": 57,
-   "cum_wan": 57033.360797
+   "cum_wan": 57033.607554999995
   },
   {
    "nm": "珠穆朗玛：云中彼岸",
-   "realtime_wan": 7.138327,
-   "ratio": 4.37,
+   "realtime_wan": 7.491582000000001,
+   "ratio": 4.45,
    "days": 25,
-   "cum_wan": 2971.287132
-  },
-  {
-   "nm": "悲伤逆流成河",
-   "realtime_wan": 6.354919000000001,
-   "ratio": 3.89,
-   "days": 2993,
-   "cum_wan": 36316.521268000004
+   "cum_wan": 2971.640387
   },
   {
    "nm": "什么意思夫妇",
-   "realtime_wan": 6.196848999999999,
-   "ratio": 3.79,
+   "realtime_wan": 6.530704,
+   "ratio": 3.88,
    "days": 61,
-   "cum_wan": 44823.332547000005
+   "cum_wan": 44823.666401999995
+  },
+  {
+   "nm": "悲伤逆流成河",
+   "realtime_wan": 6.479598,
+   "ratio": 3.85,
+   "days": 2993,
+   "cum_wan": 36316.645947000005
   },
   {
    "nm": "欢迎来龙餐馆",
-   "realtime_wan": 6.019012,
-   "ratio": 3.68,
+   "realtime_wan": 6.18636,
+   "ratio": 3.67,
    "days": 112,
-   "cum_wan": 242047.435592
+   "cum_wan": 242047.60294
   },
   {
    "nm": "沙丘",
-   "realtime_wan": 5.8061110000000005,
-   "ratio": 3.55,
+   "realtime_wan": 5.931781,
+   "ratio": 3.52,
    "days": 1866,
-   "cum_wan": 26584.737368000002
+   "cum_wan": 26584.863038
   }
  ],
  "presale": [
@@ -77,8 +77,8 @@
    "id": 1441786,
    "nm": "沙丘2",
    "rt": "2026-12-04",
-   "wish": 241689,
-   "wish_delta_1d": 327,
+   "wish": 241813,
+   "wish_delta_1d": 279,
    "on_sale": true,
    "pooled": true
   },
@@ -113,8 +113,8 @@
    "id": 1503022,
    "nm": "西游记之真假美猴王",
    "rt": "2026-12-05",
-   "wish": 12566,
-   "wish_delta_1d": 605,
+   "wish": 12702,
+   "wish_delta_1d": 443,
    "on_sale": true,
    "pooled": true
   },
@@ -131,35 +131,35 @@
    "id": 1535847,
    "nm": "喜欢了你一整个青春",
    "rt": "2026-12-05",
-   "wish": 9095,
-   "wish_delta_1d": null,
+   "wish": 9916,
+   "wish_delta_1d": 1381,
    "on_sale": true,
-   "pooled": false
+   "pooled": true
   },
   {
    "id": 1413048,
    "nm": "蔓延",
    "rt": "2026-12-04",
-   "wish": 5498,
-   "wish_delta_1d": 1283,
+   "wish": 5507,
+   "wish_delta_1d": 1275,
    "on_sale": true,
    "pooled": true
   },
   {
-   "id": 1599810,
-   "nm": "阴阳路惊魂",
-   "rt": "2026-10-30",
-   "wish": 4795,
-   "wish_delta_1d": 141,
-   "on_sale": true,
+   "id": 1498217,
+   "nm": "凶宅怪谈",
+   "rt": "2026-12-05",
+   "wish": 4874,
+   "wish_delta_1d": 398,
+   "on_sale": false,
    "pooled": false
   },
   {
    "id": 1855083,
    "nm": "悲惨世界",
    "rt": "2026-12-04",
-   "wish": 4526,
-   "wish_delta_1d": 979,
+   "wish": 4856,
+   "wish_delta_1d": 813,
    "on_sale": true,
    "pooled": true
   }
@@ -302,8 +302,8 @@
    "nm": "通灵惊魂",
    "rt": "2026-12-03",
    "status": "WATCHING",
-   "wish": 1619,
-   "wish_delta_1d": 106,
+   "wish": 1660,
+   "wish_delta_1d": 98,
    "maoyan_score": null,
    "target_yi": 3.0,
    "links": []
@@ -313,8 +313,8 @@
    "nm": "蔓延",
    "rt": "2026-12-04",
    "status": "WATCHING",
-   "wish": 5498,
-   "wish_delta_1d": 1283,
+   "wish": 5507,
+   "wish_delta_1d": 1275,
    "maoyan_score": null,
    "target_yi": 3.0,
    "links": []
@@ -324,8 +324,8 @@
    "nm": "沙丘2",
    "rt": "2026-12-04",
    "status": "WATCHING",
-   "wish": 241689,
-   "wish_delta_1d": 327,
+   "wish": 241813,
+   "wish_delta_1d": 279,
    "maoyan_score": null,
    "target_yi": 3.0,
    "links": []
@@ -335,8 +335,8 @@
    "nm": "黑楼凶魂",
    "rt": "2026-12-04",
    "status": "WATCHING",
-   "wish": 3798,
-   "wish_delta_1d": 77,
+   "wish": 3823,
+   "wish_delta_1d": 63,
    "maoyan_score": null,
    "target_yi": 3.0,
    "links": []
@@ -346,8 +346,8 @@
    "nm": "目击者约瑟芬",
    "rt": "2026-12-04",
    "status": "WATCHING",
-   "wish": 2354,
-   "wish_delta_1d": 500,
+   "wish": 2516,
+   "wish_delta_1d": 411,
    "maoyan_score": null,
    "target_yi": 3.0,
    "links": []
@@ -357,8 +357,8 @@
    "nm": "蛛楼",
    "rt": "2026-12-04",
    "status": "WATCHING",
-   "wish": 4369,
-   "wish_delta_1d": 633,
+   "wish": 4509,
+   "wish_delta_1d": 547,
    "maoyan_score": null,
    "target_yi": 3.0,
    "links": []
@@ -368,8 +368,8 @@
    "nm": "悲惨世界",
    "rt": "2026-12-04",
    "status": "WATCHING",
-   "wish": 4526,
-   "wish_delta_1d": 979,
+   "wish": 4856,
+   "wish_delta_1d": 813,
    "maoyan_score": null,
    "target_yi": 3.0,
    "links": []
@@ -379,8 +379,19 @@
    "nm": "西游记之真假美猴王",
    "rt": "2026-12-05",
    "status": "WATCHING",
-   "wish": 12566,
-   "wish_delta_1d": 605,
+   "wish": 12702,
+   "wish_delta_1d": 443,
+   "maoyan_score": null,
+   "target_yi": 3.0,
+   "links": []
+  },
+  {
+   "id": 1535847,
+   "nm": "喜欢了你一整个青春",
+   "rt": "2026-12-05",
+   "status": "WATCHING",
+   "wish": 9916,
+   "wish_delta_1d": 1381,
    "maoyan_score": null,
    "target_yi": 3.0,
    "links": []
